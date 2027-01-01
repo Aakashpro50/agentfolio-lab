@@ -3,11 +3,18 @@
   "sources": [
     "OpenAI",
     "Google AI",
+    "Google DeepMind",
     "Hugging Face",
     "MIT News",
     "TechCrunch"
   ],
   "stories": [
+    [
+      "2027-01-01",
+      "TechCrunch",
+      "How to regain control of your feed if you’re sticking with social media",
+      "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
+    ],
     [
       "2026-12-31",
       "TechCrunch",
@@ -27,6 +34,12 @@
       "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231"
     ],
     [
+      "2026-12-31",
+      "Hugging Face",
+      "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "https://huggingface.co/blog/agentic-resource-discovery"
+    ],
+    [
       "2026-12-30",
       "TechCrunch",
       "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -37,12 +50,6 @@
       "TechCrunch",
       "How to get the AI pop-ups in your Google Docs to go away",
       "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
-    ],
-    [
-      "2026-12-30",
-      "Hugging Face",
-      "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "https://huggingface.co/blog/agentic-resource-discovery"
     ],
     [
       "2026-12-29",
@@ -85,12 +92,6 @@
       "TechCrunch",
       "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
       "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
-    ],
-    [
-      "2026-12-28",
-      "TechCrunch",
-      "Can a word-guessing game keep AI under control?",
-      "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
     ],
     [
       "2026-12-28",
