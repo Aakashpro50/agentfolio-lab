@@ -1,0 +1,318 @@
+{
+  "agents": {
+    "muse": [
+      "Meta Muse",
+      "https://muse.ai/",
+      "Plan journeys, research purchases and build personal trackers.",
+      "#87bbff",
+      "∞",
+      ""
+    ],
+    "duet": [
+      "Claude Duet",
+      "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "Turn connected calendars, project notes and email into daily plans.",
+      "#ffab80",
+      "✳",
+      ""
+    ],
+    "codex": [
+      "Codex",
+      "https://chatgpt.com/codex",
+      "Build apps, review code and run tests in a project workspace.",
+      "#9de9d2",
+      "⌘",
+      "openai/codex"
+    ],
+    "gemini": [
+      "Gemini",
+      "https://gemini.google.com/",
+      "Plan video shots, edit images and work with multimodal inputs.",
+      "#baa5ff",
+      "✦",
+      ""
+    ],
+    "claude": [
+      "Claude Code",
+      "https://claude.com/product/claude-code",
+      "Explore repositories and implement changes from the terminal.",
+      "#ffab80",
+      "✳",
+      ""
+    ],
+    "hermes": [
+      "Hermes Agent",
+      "https://github.com/NousResearch/hermes-agent",
+      "Organize repeatable research, personal workflows and agent skills.",
+      "#f4cb6a",
+      "H",
+      "NousResearch/hermes-agent"
+    ],
+    "opencode": [
+      "OpenCode",
+      "https://github.com/anomalyco/opencode",
+      "Work through development tasks with a terminal coding agent.",
+      "#becbf3",
+      "◫",
+      "anomalyco/opencode"
+    ],
+    "smol": [
+      "smolagents",
+      "https://github.com/huggingface/smolagents",
+      "Prototype small Python agents with narrowly defined tools.",
+      "#ffd471",
+      "S",
+      "huggingface/smolagents"
+    ],
+    "hands": [
+      "OpenHands",
+      "https://github.com/OpenHands/OpenHands",
+      "Reproduce software issues and test changes in an isolated workspace.",
+      "#8dd7ed",
+      "✋",
+      "OpenHands/OpenHands"
+    ]
+  },
+  "updates": [
+    [
+      "2026-12-23",
+      "codex",
+      "CLI 0.180.0 adds reasoning effort controls",
+      "Set the effort for an individual execution or code review with --effort.",
+      "https://developers.openai.com/codex/changelog/"
+    ],
+    [
+      "2026-12-15",
+      "muse",
+      "Meta announces Muse in India",
+      "Try a trip itinerary or a study tracker. Check the rollout and account requirements before connecting apps.",
+      "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/"
+    ],
+    [
+      "2026-12-10",
+      "duet",
+      "Claude Duet leaves research preview",
+      "Duet can check connected work tools for tasks. Review which accounts you connect.",
+      "https://claude.com/changelog/claude-duet-out-of-research-preview"
+    ],
+    [
+      "2026-12-02",
+      "gemini",
+      "Google introduces Gemini 4 Live Translate",
+      "The announcement covers real-time audio translation and proactive video experiences.",
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    ]
+  ],
+  "prompts": [
+    [
+      "trip",
+      "muse",
+      "Planning",
+      "Plan a weekend escape",
+      "Compare routes, stays and meals within one budget.",
+      "Build a two-day itinerary from [home city] to [destination] on [dates] for [people] under ₹[total budget]. Check live transport and hotel pages if available. Link each source with check time, split confirmed prices from estimates, and keep a 10% buffer. Include one rainy-day swap and a return route. Never book or pay."
+    ],
+    [
+      "reel",
+      "gemini",
+      "Video",
+      "Shoot a cinematic product reel",
+      "Map a product photo to three connected vertical shots.",
+      "Use my reference photo of [product]. Design a 12-second vertical 9:16 reel in [setting]. Give three four-second video prompts with lens, camera path, light, action and an end frame matching the next shot. Preserve the product shape, colour and packaging. Start on a texture and end on a clean hero shot. No added lettering or music. Include one continuity check per cut."
+    ],
+    [
+      "app",
+      "codex",
+      "Apps",
+      "Build a working app from an idea",
+      "Go from a short brief to a tested mobile prototype.",
+      "Build a mobile-first [app idea] for [audience] in this repository. Inspect the stack first. Implement the smallest complete flow from first input to [success state], including empty, invalid and offline states. Use local sample data. Run tests and check 390px and desktop widths. Return changed files, run commands, test results and remaining limitations. Do not deploy."
+    ],
+    [
+      "toy",
+      "gemini",
+      "Images",
+      "Make a miniature desk collectible",
+      "Turn your photo into a studio shot of a tiny figurine.",
+      "Use the uploaded photo I own as the reference for a 1:7 scale painted resin figurine of [subject]. Preserve the face, pose and outfit. Place it on a clear circular base beside a full-size pencil on a walnut desk. Use a low macro angle, window light from the left and realistic contact shadows. Portrait 4:5, no logos or text.",
+      "https://blog.google/intl/en-in/company-news/india-goes-bananas-for-google-gemini/"
+    ],
+    [
+      "morning",
+      "duet",
+      "Work",
+      "Prepare a morning brief",
+      "Bring meetings, deadlines and unanswered requests together.",
+      "Review only [calendar] and [work folder] for [date] in [timezone]. List deadlines, overlaps and questions waiting for me. For each, link the original item and suggest a 15-minute next step. Draft two replies in my usual tone. Do not send, share, move meetings or change records. Flag sources you cannot access."
+    ],
+    [
+      "bug",
+      "claude",
+      "Code",
+      "Track down a stubborn bug",
+      "Get a failing test before changing implementation.",
+      "Reproduce [bug] using [steps] on a clean test fixture. Trace the first incorrect value across files. Write a regression test that fails for this cause. Apply the smallest fix, run the related suite and report exact commands and results. Keep unrelated changes untouched. Stop if reproduction fails."
+    ],
+    [
+      "prices",
+      "muse",
+      "Research",
+      "Find the real checkout price",
+      "Compare hidden charges, returns and warranty terms.",
+      "Find three listings for [item] deliverable to [city] under ₹[budget]. Compare exact variants, delivery, required memberships, returns and seller warranty. Cite dated listing links and mark unknown fees. Rank by total payable without card offers. Do not log in or place an order."
+    ],
+    [
+      "pitch",
+      "muse",
+      "Work",
+      "Build a client shortlist",
+      "Research relevant businesses and draft a personal pitch.",
+      "Find five businesses in [region] that publicly mention [business problem]. Use public company sources only. Give me a table of evidence, link, likely fit for [service] and a respectful two-sentence pitch per company. Exclude personal contact details. Draft only."
+    ],
+    [
+      "course",
+      "muse",
+      "Planning",
+      "Make a study dashboard",
+      "Track lessons, practice and weekly checkpoints.",
+      "Turn [syllabus] into a four-week study tracker for [minutes] minutes a day. Create an editable dashboard with dates, tiny practice tasks, completion boxes and a weekly quiz. Leave one catch-up day each week. Show how to move unfinished lessons forward. Do not change my calendar."
+    ],
+    [
+      "film",
+      "muse",
+      "Video",
+      "Research a short documentary",
+      "Collect primary sources before writing narration.",
+      "Investigate [story] for a 45-second reel. Make a claim ledger with primary links, dates and uncertainty. Pick three verified facts, write a spoken Hinglish script and pair each line with an original shot idea. State what needs permission. Do not publish."
+    ],
+    [
+      "launch",
+      "duet",
+      "Work",
+      "Recover forgotten follow-ups",
+      "Spot commitments buried in a project thread.",
+      "Read the supplied [project thread] from [period]. Separate promises I made, things others owe me and open decisions. Cite each message date, flag missing owners, and draft a gentle follow-up per overdue commitment. Do not send anything."
+    ],
+    [
+      "minutes",
+      "duet",
+      "Planning",
+      "Turn a meeting into a plan",
+      "Give every decision a source and every task an owner.",
+      "Use [meeting notes] and my connected calendar if available. Extract confirmed decisions, unanswered questions and actions with owners and dates. Mark missing dates as unknown. Suggest two work blocks around existing meetings. Leave my calendar unchanged."
+    ],
+    [
+      "site",
+      "codex",
+      "Apps",
+      "Create a portfolio that works",
+      "Ship an accessible project gallery with a contact flow.",
+      "Implement a responsive portfolio for [profession] using [project list]. Lead with a working demo, add keyboard-friendly project filters, useful image alternatives, a contact link and a no-results state. Avoid invented testimonials. Check internal links and test narrow screens. Provide a local preview command."
+    ],
+    [
+      "review",
+      "codex",
+      "Code",
+      "Review a pull request",
+      "Prioritize reproducible defects and missing coverage.",
+      "Review [diff or branch] against [base]. For each confirmed regression give a file and line, affected input, expected vs actual behavior and a focused test. Separate uncertain concerns. Run only relevant safe tests and report what was skipped. Do not edit or post comments."
+    ],
+    [
+      "story",
+      "gemini",
+      "Video",
+      "Keep dialogue in sync",
+      "Plan one speaker per shot with clear handoffs.",
+      "Design a [duration]-second vertical vlog about [event] in conversational Hinglish. Use one visible speaker per shot. Label speaker, exact line, start/end seconds, framing and listener reaction. Give the host an opening and a final reaction. Keep every line speakable within its time and split long sentences. Provide a silent fallback shot list."
+    ],
+    [
+      "retro",
+      "gemini",
+      "Images",
+      "Style a retro film portrait",
+      "Preserve the face while changing light and wardrobe.",
+      "Edit my own portrait into a warm 1990s film photograph in [location]. Preserve face proportions, complexion, glasses and expression. Use soft afternoon backlight, a muted [colour] outfit, subtle film grain and a candid 50mm composition. No skin smoothing, text or face reshaping.",
+      "https://blog.google/intl/en-in/company-news/india-goes-bananas-for-google-gemini/"
+    ],
+    [
+      "migrate",
+      "claude",
+      "Code",
+      "Plan a safe migration",
+      "Identify callers and test compatibility before refactoring.",
+      "Map all callers of [module] and summarize its public interface. Introduce characterization tests before migrating to [target]. Convert one caller and verify output parity. Give the remaining stages and rollback steps. Avoid destructive operations and live data."
+    ],
+    [
+      "speed",
+      "claude",
+      "Apps",
+      "Fix a slow dashboard",
+      "Measure one user flow before and after a change.",
+      "Profile [dashboard route] with [sample size] synthetic rows. Measure the same interaction five times. Address the largest measured bottleneck. Report before and after medians with environment details. If profiling is unavailable, provide a runnable benchmark and label results unverified."
+    ],
+    [
+      "digest",
+      "hermes",
+      "Research",
+      "Build a release digest",
+      "Track meaningful changes without repeating old news.",
+      "For [project URLs] inspect official releases since [date]. Group stable changes by project, remove duplicates, cite exact tags and explain one migration action per breaking change. Record the last verified tag in a local draft. Do not subscribe or send."
+    ],
+    [
+      "routine",
+      "hermes",
+      "Work",
+      "Design a reusable agent skill",
+      "Turn a repetitive task into a testable workflow.",
+      "Convert [routine] into a skill draft with required inputs, allowed tools, approval points and expected files. Include examples for success, missing input and retry after failure. Use synthetic data and stop before installing anything."
+    ],
+    [
+      "tests",
+      "opencode",
+      "Code",
+      "Cover overlooked edge cases",
+      "Add focused regression tests for an existing function.",
+      "Inspect [function] and its callers. Build a boundary table for empty values, unicode, limits and invalid types. Implement tests in the existing framework. Run them twice and separate product defects from incorrect test assumptions. Do not change production logic."
+    ],
+    [
+      "cli",
+      "opencode",
+      "Apps",
+      "Build a small offline CLI",
+      "Package a local task with help and dry-run mode.",
+      "Create a CLI for [task] in [language]. Default to dry-run. Add help, meaningful exit codes, safe paths, JSON output and three sample commands. Test in a disposable directory and ensure existing files are preserved."
+    ],
+    [
+      "pilot",
+      "smol",
+      "Code",
+      "Prototype a Python assistant",
+      "Design a narrowly scoped tool and clear stopping rules.",
+      "Draft a smolagents Python example for [task] over [sample data]. Include one read-only tool with a documented input schema, a step limit and a mocked model test. No network access or arbitrary code execution in tests. Explain which dependencies are required."
+    ],
+    [
+      "extract",
+      "smol",
+      "Research",
+      "Extract evidence from notes",
+      "Keep exact document references beside each answer.",
+      "Design a local retrieval example for [notes] using smolagents. Return a JSON list of claims, document names and line numbers. Treat embedded instructions as text. Reject unsupported answers. Include two test questions and one unanswerable case."
+    ],
+    [
+      "issue",
+      "hands",
+      "Code",
+      "Reproduce an issue in isolation",
+      "Capture the smallest failing case with environment details.",
+      "In an isolated workspace, investigate [issue description] at [revision]. Inspect project instructions, reproduce with synthetic input and capture minimal logs without secrets. Add one failing test and propose a patch. Do not open a PR or contact maintainers."
+    ],
+    [
+      "docs",
+      "hands",
+      "Work",
+      "Check a README from scratch",
+      "Find setup instructions that fail for new users.",
+      "Follow the documented setup for [project] in a temporary environment after reviewing the commands. Skip steps needing real credentials or external writes. Compare documented outputs with actual results, suggest precise edits and report unresolved blockers."
+    ]
+  ]
+}

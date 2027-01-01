@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Agentfolio — AI agent prompts, tools & updates</title>
+    <meta
+      name="description"
+      content="Explore AI agents by task. Customize free prompts for Muse, Gemini, Codex, Claude and open-source tools."
+    />
+    <meta name="theme-color" content="#111316" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <a href="#prompts" class="brand"
+          ><svg
+            viewBox="0 0 40 40"
+            width="35"
+            fill="currentColor"
+            aria-hidden="true"
+          >
+            <path
+              d="M1 34 16 5h9L10 34zm15 0 11-21 5 9-6 12zm15 0 4-8 4 8z"
+            /></svg
+          >Agentfolio</a
+        >
+        <nav>
+          <a href="#prompts">Prompts</a><a href="#agents">Agents</a
+          ><a href="#open">Open source</a><a href="#updates">Updates</a>
+        </nav>
+        <a class="btn" id="saved" href="#saved"
+          ><i data-icon="save"></i> Saved <b id="num">0</b></a
+        >
+      </div>
+    </header>
+    <main class="wrap">
+      <section id="hero">
+        <svg id="sky" viewBox="0 0 550 300" aria-hidden="true"></svg>
+        <div class="over">
+          <div class="kicker"><span>✦</span> AI AGENT LIBRARY</div>
+          <h1>What will you <em>build?</em></h1>
+          <p>Pick an agent, tailor a prompt and take it with you.</p>
+          <label class="search"
+            ><i data-icon="search"></i
+            ><input
+              type="search"
+              id="search"
+              aria-label="Search prompts or agents"
+              placeholder="Search prompts, agents or tasks…"
+            /><kbd>/</kbd></label
+          >
+        </div>
+      </section>
+      <div id="page" aria-live="polite">Loading the library…</div>
+    </main>
+    <footer class="wrap">
+      <span
+        >Agentfolio · Built by
+        <a href="https://github.com/Aakashpro50">Akash Das</a></span
+      ><a href="https://github.com/Aakashpro50/agentfolio-lab">GitHub ↗</a
+      ><button id="about">Sources & disclosures</button>
+    </footer>
+    <dialog id="modal">
+      <button id="close" aria-label="Close">×</button>
+      <div id="inside"></div>
+    </dialog>
+    <div id="toast" role="status"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
