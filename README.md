@@ -25,3 +25,7 @@ The main branch is served by GitHub Pages. An external scheduled task reviews pu
 ## Scope
 
 Independent guide by Akash Das. Product names belong to their owners. Agent capabilities, limits and pricing vary. Review prompts before granting access, especially for purchases and outbound messages. The app runs no agents. Hosting providers may process standard access logs.
+
+## AI newsroom
+
+The GitHub Actions workflow runs every six hours at minute 17 UTC. It uses Python 3 and curl to collect dated headlines and direct links from six publishers. No publisher article body is copied. A failed publisher keeps its previous items. A complete outage leaves the feed unchanged. GitHub Pages serves a bundled snapshot and checks the repository for a newer copy. Content edits for prompts and product updates are managed separately. Run `python3 fetch_news.py` to refresh manually. The Muse invite copy and offer text are in app.js and require a matching approved join URL in referrals.json.

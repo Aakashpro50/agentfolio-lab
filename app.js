@@ -112,7 +112,100 @@ const meta = (id) =>
   "</span>" +
   esc(agents[id][0]) +
   "</div>";
+let news = { stories: [] },
+  publisher = "",
+  shown = 18;
+function invite() {
+  if (!safe(refs.muse)) return "";
+  return (
+    '<div class="offer"><div><strong>Meta Muse · Referral</strong><div>Join, then enter <b>MX2906</b> in Settings within 48 hours. Both of us may get 1 billion tokens each if eligible. Check the offer in Muse.</div></div><button class="btn code" data-code="MX2906">MX2906 ' +
+    icon("copy") +
+    "</button>" +
+    link(refs.muse, "Join Muse", true) +
+    "</div>"
+  );
+}
+function cover(i) {
+  let colors = [
+      "#c3aaff",
+      "#ff9777",
+      "#87dbff",
+      "#c4fa76",
+      "#ffbcda",
+      "#ffda83",
+    ],
+    ink = colors[i % 6],
+    shape = "";
+  for (let j = 0; j < 24; j++) {
+    let x = 25 + j * 5,
+      y = 55 + 23 * Math.sin(j / 5 + i),
+      angle = j * 4 + i * 34;
+    shape +=
+      '<rect width="76" height="56" x="-38" y="-28" rx="' +
+      [6, 27, 1][i % 3] +
+      '" transform="translate(' +
+      x +
+      " " +
+      y +
+      ") rotate(" +
+      angle +
+      ')" stroke="#151623" stroke-width="1.25" fill="' +
+      ink +
+      '"/>';
+  }
+  return (
+    '<svg aria-hidden="true" class="cover" viewBox="0 0 180 110" preserveAspectRatio="xMidYMid slice" style="background:' +
+    ink +
+    '">' +
+    shape +
+    "</svg>"
+  );
+}
+function headline(s, i) {
+  let [date, name, title, url] = s;
+  return (
+    '<a class="story" rel="noreferrer noopener" target="_blank" href="' +
+    safe(url) +
+    '">' +
+    cover(i) +
+    "<div><small>" +
+    esc(name) +
+    " · " +
+    esc(date) +
+    "</small><h3>" +
+    esc(title) +
+    " ↗</h3></div></a>"
+  );
+}
+function highlights() {
+  let seen = new Set(),
+    recent = news.stories
+      .filter((s) => !seen.has(s[1]) && seen.add(s[1]))
+      .slice(0, 3);
+  return (
+    '<div class="picks"><a href="#prompts?agent=muse">∞ &nbsp; Meta Muse</a><a href="#prompts?category=Video">▷ &nbsp; Video studio</a><a href="#prompts?category=Apps">⌘ &nbsp; Build an app</a><a href="#prompts?category=Images">✦ &nbsp; Image studio</a><button data-random="yes">Shuffle ↗</button></div>' +
+    (recent.length
+      ? '<div class="line desk"><h2>AI news</h2><a href="#news">All ' +
+        news.stories.length +
+        ' stories →</a></div><div class="briefs">' +
+        recent.map(headline).join("") +
+        "</div>"
+      : "") +
+    invite()
+  );
+}
+document.addEventListener("click", (e) => {
+  if (e.target.closest("[data-code]")) copy("MX2906", "Muse code copied");
+  if (e.target.closest("[data-random]"))
+    edit(prompts[Math.floor(Math.random() * prompts.length)]);
+  if (e.target.closest("[data-more]")) {
+    shown += 18;
+    render();
+  }
+});
 function outbound(id) {
+  if (id === "muse" && safe(refs.muse))
+    return invite() + link(agents.muse[1], "Direct link");
   const ad = safe(refs[id]);
   return ad
     ? '<div class="notice">Referral · Akash may earn credits or commission if you use this link.</div><div class="actions">' +
@@ -200,7 +293,43 @@ function render() {
   let main = "",
     content = "",
     layout = "grid";
-  if (view === "agents" || view === "open") {
+  document.body.dataset.view = view;
+  $("search").placeholder =
+    view === "news"
+      ? "Search headlines and publishers…"
+      : "Search prompts, agents or tasks…";
+  if (view === "news") {
+    let sources = [...new Set(news.stories.map((s) => s[1]))];
+    let list = news.stories.filter(
+      (s) => (!publisher || s[1] === publisher) && matches(s.join(" ")),
+    );
+    let dropdown =
+      '<select id="publisher" aria-label="News source"><option value="">All publishers</option>' +
+      sources
+        .map(
+          (n) =>
+            "<option " +
+            (n === publisher ? "selected" : "") +
+            ">" +
+            esc(n) +
+            "</option>",
+        )
+        .join("") +
+      "</select>";
+    main =
+      head("AI news", list.length, dropdown) +
+      '<p class="sub">' +
+      (news.checked
+        ? "Feed check · " +
+          esc(news.checked) +
+          " UTC · " +
+          news.sources.length +
+          " sources refreshed. Read full stories at the publishers."
+        : "News feed unavailable.") +
+      "</p>";
+    layout = "newspaper";
+    content = list.map(headline).join("");
+  } else if (view === "agents" || view === "open") {
     let open = view === "open",
       list = Object.entries(agents).filter(
         ([id, a]) => (!open || a[5]) && matches(a.join(" ")),
@@ -291,7 +420,14 @@ function render() {
     if (cat === "Trends")
       main +=
         '<p class="sub">Original takes on documented trends. Open Customize for the source. These are not live popularity rankings.</p>';
-    content = list.map(card).join("");
+    if (view === "prompts" && !q && !filter && !cat) main = highlights() + main;
+    content =
+      list.slice(0, shown).map(card).join("") +
+      (list.length > shown
+        ? '<button class="btn more" data-more="yes">Show more · ' +
+          (list.length - shown) +
+          " remaining</button>"
+        : "");
   }
   $("page").innerHTML =
     main +
@@ -302,6 +438,11 @@ function render() {
           ? "Bookmark a prompt to find it here."
           : "No matching results. Try another search or agent.") +
         '</p><br><button class="btn" data-reset="yes">Browse all prompts</button></div>');
+  if ($("publisher"))
+    $("publisher").onchange = (e) => {
+      publisher = e.target.value;
+      render();
+    };
   if ($("agent"))
     $("agent").onchange = (e) => {
       filter = e.target.value;
@@ -368,11 +509,14 @@ async function copy(text, msg = "Copied!") {
   }
 }
 function reset() {
+  publisher = "";
+  shown = 18;
   filter = cat = $("search").value = "";
 }
 function route() {
   reset();
   filter = new URLSearchParams(location.hash.split("?")[1]).get("agent") || "";
+  cat = new URLSearchParams(location.hash.split("?")[1]).get("category") || "";
   if (!Object.hasOwn(agents, filter)) filter = "";
   render();
   window.scrollTo(0, 0);
@@ -394,6 +538,7 @@ $("page").onclick = (e) => {
   if (d.edit) edit(prompts.find((p) => p[0] === d.edit));
   if (d.copy) copy(prompts.find((p) => p[0] === d.copy)[5]);
   if (d.cat !== undefined) {
+    shown = 18;
     cat = d.cat;
     let x = document.querySelector(".tabs").scrollLeft;
     render();
@@ -425,18 +570,38 @@ document.addEventListener("keydown", (e) => {
   }
 });
 Promise.all(
-  ["catalog", "referrals"].map((n) =>
+  ["catalog", "referrals", "news"].map((n) =>
     fetch(n + ".json", { cache: "no-cache" })
       .then((r) => r.json())
       .catch((e) => {
+        if (n === "news") return { stories: [] };
         if (n === "referrals") return {};
         throw e;
       }),
   ),
 )
-  .then(([data, r]) => {
+  .then(([data, r, seed]) => {
+    news = seed;
     ({ agents, prompts, updates } = data);
     refs = r;
+    // Pages builds can lag behind commits made with the Actions token.
+    if (location.hostname === "aakashpro50.github.io")
+      fetch(
+        "https://raw.githubusercontent.com/Aakashpro50/agentfolio-lab/main/news.json",
+        { cache: "no-cache" },
+      )
+        .then((r) => r.json())
+        .then((fresh) => {
+          if (
+            Array.isArray(fresh.stories) &&
+            fresh.checked >= news.checked &&
+            JSON.stringify(fresh) !== JSON.stringify(news)
+          ) {
+            news = fresh;
+            if (mode() === "news" || mode() === "prompts") render();
+          }
+        })
+        .catch(() => {});
     window.onhashchange = route;
     $("search").oninput = render;
     route();

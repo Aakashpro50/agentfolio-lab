@@ -606,3 +606,247 @@ body:has(dialog[open]) {
     width: 51%;
   }
 }
+#hero {
+  padding: 34px 0;
+  background: radial-gradient(ellipse at 76% 40%, #251f3e66, transparent 52%);
+}
+.picks {
+  display: flex;
+  gap: 9px;
+  overflow: auto;
+  padding: 17px 0;
+  scrollbar-width: thin;
+}
+.picks > * {
+  font-weight: 600;
+  border: 1px solid #383a45;
+  border-radius: 9px;
+  padding: 9px 16px;
+  white-space: nowrap;
+  font-size: 14px;
+}
+.picks a:nth-child(1) {
+  color: #a2cdff;
+  background: #192539;
+}
+.picks a:nth-child(2) {
+  color: #d2bcff;
+  background: #27213b;
+}
+.picks a:nth-child(3) {
+  color: #fbb698;
+  background: #332321;
+}
+.picks a:nth-child(4) {
+  color: #ffbde6;
+  background: #322337;
+}
+.picks button {
+  margin-left: auto;
+  color: var(--green);
+}
+.picks > *:hover {
+  border-color: currentColor;
+}
+.desk {
+  margin: 8px 0 14px;
+}
+.desk a {
+  color: var(--green);
+  font-size: 14px;
+}
+.story {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--edge);
+  background: #181a20;
+  border-radius: 14px;
+}
+.story:hover {
+  border-color: #89986d;
+}
+.story small {
+  color: #b7bac8;
+  font-size: 12px;
+}
+.story h3 {
+  font-size: 16px;
+  line-height: 1.32;
+  margin: 6px 0 0;
+  letter-spacing: -0.3px;
+  overflow-wrap: anywhere;
+}
+.cover {
+  width: 26%;
+  flex-shrink: 0;
+  aspect-ratio: 1/1.15;
+  border-radius: 8px;
+}
+.briefs,
+.newspaper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+.newspaper .story {
+  padding: 16px;
+}
+.newspaper .story:nth-child(-n + 3) {
+  display: block;
+}
+.newspaper .story:nth-child(-n + 3) .cover {
+  width: 100%;
+  aspect-ratio: 2.7;
+  margin-bottom: 8px;
+}
+.newspaper .story:nth-child(-n + 3) h3 {
+  font-size: 21px;
+}
+.offer {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 20px 0 5px;
+  background: linear-gradient(105deg, #19283d, #1d1b2f);
+  border: 1px solid #394360;
+  border-radius: 14px;
+  padding: 15px 19px;
+  flex-wrap: wrap;
+  color: #c0c8de;
+  font-size: 14px;
+}
+.offer strong {
+  color: #f6faff;
+  font-size: 16px;
+}
+.offer > div {
+  flex: 1 1 340px;
+}
+.offer a {
+  color: #c2daff;
+  font-weight: bold;
+}
+.offer .code {
+  font: bold 15px monospace;
+  color: #d0e3ff;
+  border: 1px dashed #7498cc;
+  background: #192535;
+}
+.code svg {
+  width: 16px;
+  height: 16px;
+}
+.more {
+  grid-column: 1/-1;
+}
+.grid article {
+  background: linear-gradient(140deg, #1d2028, #17191d);
+}
+body:not([data-view="prompts"]) #hero {
+  padding: 16px 0;
+}
+body:not([data-view="prompts"]) #hero :is(h1, p, svg#sky, .kicker) {
+  display: none;
+}
+body:not([data-view="prompts"]) #hero .over {
+  width: 100%;
+}
+body:not([data-view="prompts"]) .search {
+  margin: 0;
+  width: 100%;
+  max-width: 100%;
+}
+.offer a:hover {
+  text-decoration: underline;
+}
+@media (max-width: 1040px) {
+  .briefs,
+  .newspaper {
+    grid-template-columns: 1fr 1fr;
+  }
+  .briefs .story:last-child {
+    grid-column: 1/-1;
+  }
+  .briefs .story:last-child .cover {
+    width: 75px;
+    aspect-ratio: 1;
+  }
+  nav {
+    gap: 12px;
+    font-size: 14px;
+  }
+}
+@media (max-width: 760px) {
+  nav {
+    gap: 8px;
+    font-size: 13px;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+  .briefs {
+    display: flex;
+    overflow: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: thin;
+    padding-bottom: 7px;
+  }
+  .briefs .story {
+    flex: 0 0 89%;
+    scroll-snap-align: start;
+  }
+  .newspaper {
+    grid-template-columns: 1fr;
+  }
+  .picks > * {
+    font-size: 13px;
+    padding: 8px 11px;
+  }
+  .offer {
+    padding: 14px;
+    gap: 10px;
+    margin-top: 10px;
+  }
+  .offer > div {
+    flex-basis: 100%;
+  }
+  .story h3 {
+    font-size: 15px;
+  }
+  #hero {
+    padding: 23px 0;
+  }
+  .desk {
+    margin: 3px 0 9px;
+  }
+  #hero p {
+    max-width: 90%;
+  }
+  #sky {
+    width: 49%;
+    right: -4%;
+    top: 14px;
+  }
+  .newspaper .story:nth-child(-n + 3) h3 {
+    font-size: 18px;
+  }
+  .kicker {
+    letter-spacing: 1px;
+    font-size: 10px;
+  }
+}
+@media (max-width: 370px) {
+  nav {
+    font-size: 12px;
+    gap: 7px;
+  }
+  .kicker {
+    font-size: 9px;
+    letter-spacing: 0;
+  }
+  .offer {
+    font-size: 13px;
+  }
+}

@@ -313,6 +313,438 @@
       "Check a README from scratch",
       "Find setup instructions that fail for new users.",
       "Follow the documented setup for [project] in a temporary environment after reviewing the commands. Skip steps needing real credentials or external writes. Compare documented outputs with actual results, suggest precise edits and report unresolved blockers."
+    ],
+    [
+      "kit-1",
+      "muse",
+      "Work",
+      "Turn receipts into a ledger",
+      "Separate taxes and duplicate payments.",
+      "Read [redacted receipts]. Build a dated table of merchant, invoice ID, subtotal, tax, total and currency. Flag possible duplicates and unreadable fields. Reconcile by currency and return CSV text."
+    ],
+    [
+      "kit-2",
+      "muse",
+      "Planning",
+      "Coordinate a wedding weekend",
+      "Organize guest arrivals and pickups.",
+      "Group [arrival details] by station and 45-minute windows. Match groups to [available cars] and luggage limits. List conflicts and draft driver instructions without publishing guest contacts."
+    ],
+    [
+      "kit-3",
+      "muse",
+      "Research",
+      "Compare internet plans",
+      "Calculate the real first-year bill.",
+      "Check official broadband offers in [area] for [usage]. Include installation, equipment deposits, fair-use limits, taxes and renewal rates. Cite dates and links and mark unavailable prices."
+    ],
+    [
+      "kit-4",
+      "muse",
+      "Work",
+      "Prepare a refund request",
+      "Build a record of a delayed order.",
+      "Use [order history] and the seller's published policy to create a dated timeline, missing proof checklist and a concise refund email. Cite the exact policy link. Do not send."
+    ],
+    [
+      "kit-5",
+      "muse",
+      "Planning",
+      "Make a weekly meal board",
+      "Plan around food already at home.",
+      "Use [pantry list], [dietary preferences] and [budget] for a five-day meal board. Reuse ingredients in different meals. Return a shopping list by aisle with estimated quantities and separate optional items."
+    ],
+    [
+      "kit-6",
+      "muse",
+      "Research",
+      "Track a course shortlist",
+      "Find practical training with clear costs.",
+      "Compare [skill] courses for [level] using official syllabuses. Check projects, prerequisites, language, total fees and free access limits. Include a seven-day trial study plan."
+    ],
+    [
+      "kit-7",
+      "muse",
+      "Work",
+      "Find remote roles",
+      "Match actual job requirements to a CV.",
+      "Check public employer pages for [role] in [region]. Compare listed requirements against [redacted CV]. Include direct links, posting dates, skill gaps and application deadlines. Never apply automatically."
+    ],
+    [
+      "kit-8",
+      "muse",
+      "Research",
+      "Build a local guide",
+      "Verify opening hours and travel gaps.",
+      "Research [neighborhood] for a four-hour walking route themed around [interest]. Check official hours, closures and access. Provide source links and an alternative route for rain."
+    ],
+    [
+      "kit-9",
+      "muse",
+      "Planning",
+      "Organize a home move",
+      "Give each box a searchable label.",
+      "Use [room inventory] and [moving date] to produce room codes, a first-night essentials checklist and a packing schedule. Separate fragile and high-priority boxes and export printable labels."
+    ],
+    [
+      "kit-10",
+      "muse",
+      "Video",
+      "Scout a shoot location",
+      "Compare permissions, light and access.",
+      "Find three locations near [city] for [scene]. Compare public access, permit contacts, sunrise direction and travel time using official sources. Flag unknown restrictions and suggest a backup."
+    ],
+    [
+      "kit-11",
+      "duet",
+      "Work",
+      "Write a handover memo",
+      "Preserve context during leave.",
+      "Read only [project notes] for [time period]. Summarize current state, next decision, blockers and owner for each workstream. Link the latest evidence and separate proposed actions from commitments."
+    ],
+    [
+      "kit-12",
+      "duet",
+      "Work",
+      "Prepare a client call",
+      "Collect unresolved decisions.",
+      "Check [client thread] and [meeting notes] for commitments and contradictions. Build a 20-minute agenda ordered by impact. Draft three clarifying questions. Do not edit or send."
+    ],
+    [
+      "kit-13",
+      "duet",
+      "Planning",
+      "Protect focus time",
+      "Find uninterrupted work blocks.",
+      "Review [calendar] for the next five working days. Fit [priority tasks] into available 90-minute blocks with buffers. List scheduling conflicts separately and leave meetings untouched."
+    ],
+    [
+      "kit-14",
+      "duet",
+      "Work",
+      "Audit a proposal",
+      "Spot mismatched dates and scope.",
+      "Compare [proposal] against [original brief]. Map each request to a page, flag missing deliverables and inconsistent dates, and draft corrections for my review."
+    ],
+    [
+      "kit-15",
+      "duet",
+      "Research",
+      "Summarize interviews",
+      "Turn qualitative notes into evidence.",
+      "Group [anonymized interview notes] into repeated obstacles. Count unique participants per theme, include contrary examples and propose a neutral follow-up question. Do not infer demographics."
+    ],
+    [
+      "kit-16",
+      "duet",
+      "Work",
+      "Prepare a weekly summary",
+      "Link each claim to its source.",
+      "Read [project updates] from [week]. Summarize completed work, metrics, unresolved risks and next actions. Name the source for each metric and flag stale numbers. Draft only."
+    ],
+    [
+      "kit-17",
+      "gemini",
+      "Images",
+      "Restore an old photograph",
+      "Preserve texture and identity.",
+      "Repair dust and scratches in [photo I own]. Keep original faces, clothing and composition. Preserve film grain. Do not invent missing faces or writing. Return a conservative restoration and a list of uncertain areas."
+    ],
+    [
+      "kit-18",
+      "gemini",
+      "Images",
+      "Create a food campaign",
+      "Make a consistent menu photo series.",
+      "Use [dish photos] to create three 4:5 images on [surface]. Keep the ingredients and portion sizes faithful. Match shadow direction and lens perspective. Leave negative space for later typography."
+    ],
+    [
+      "kit-19",
+      "gemini",
+      "Images",
+      "Build a thumbnail concept",
+      "Compose for phone screens.",
+      "Create three thumbnail concepts for [topic]. Use one foreground object, a clear emotional cue and a contrasting background. Leave the upper left clear for a three-word title. Test readability at 160 pixels."
+    ],
+    [
+      "kit-20",
+      "gemini",
+      "Images",
+      "Design a room makeover",
+      "Keep the actual floor plan.",
+      "Restyle my [room photo] in [style]. Preserve windows, doorways, scale and camera position. Only move freestanding furniture. Give a separate list of changes sorted by estimated effort."
+    ],
+    [
+      "kit-21",
+      "gemini",
+      "Images",
+      "Make a character sheet",
+      "Lock visual details across angles.",
+      "Create front, profile and three-quarter views of [original character] on a neutral background. Fix proportions, hairstyle and clothing across all views. Include a small material palette and two expressions."
+    ],
+    [
+      "kit-22",
+      "gemini",
+      "Images",
+      "Illustrate a travel postcard",
+      "Translate a street scene into print.",
+      "Use [my landscape photo] as the base for a two-ink screenprint postcard. Retain the skyline and street geometry. Use [two colors], broad shadows, slight ink texture and a generous border."
+    ],
+    [
+      "kit-23",
+      "gemini",
+      "Video",
+      "Plan a match cut",
+      "Connect two scenes with motion.",
+      "Bridge [scene A] to [scene B] using a matching circular object. Specify the last and first frames, camera height, speed, direction and one edit point. Provide two independent video generation prompts."
+    ],
+    [
+      "kit-24",
+      "gemini",
+      "Video",
+      "Storyboard a science short",
+      "Show a mechanism step by step.",
+      "Explain [phenomenon] in 25 seconds. Start with an observable puzzle. Give five timed shots, one short spoken line each and a diagram description. Flag simplifications and list sources to verify."
+    ],
+    [
+      "kit-25",
+      "gemini",
+      "Video",
+      "Direct a one-take reveal",
+      "Choreograph a smooth vertical shot.",
+      "Plan an eight-second 9:16 shot revealing [object] behind [foreground]. Specify the start frame, camera path, focus shift, motion and end frame. No cuts, object morphing or added text."
+    ],
+    [
+      "kit-26",
+      "gemini",
+      "Video",
+      "Create a silent ad",
+      "Tell a story without dialogue.",
+      "Design a silent 15-second ad for [product] addressing [problem]. Give three visual beats showing the problem, use and result. Avoid exaggerated claims. Deliver shot prompts and a practical reshoot checklist."
+    ],
+    [
+      "kit-27",
+      "gemini",
+      "Video",
+      "Check footage continuity",
+      "Catch visual jumps before editing.",
+      "Inspect [my clips] in order. Timestamp changes in eyeline, props, light and screen direction. Suggest the smallest trim or cutaway for each issue and separate uncertain observations."
+    ],
+    [
+      "kit-28",
+      "gemini",
+      "Research",
+      "Read a chart carefully",
+      "Separate trends from assumptions.",
+      "Inspect [chart]. Identify units, time window, sample and axis breaks. Summarize visible trends with uncertainty. Label estimated readings and avoid causal claims unsupported by the chart."
+    ],
+    [
+      "kit-29",
+      "codex",
+      "Apps",
+      "Build a habit tracker",
+      "Design streaks that handle time zones.",
+      "Implement [habit list] with local storage, accessible checkboxes and a calendar. Preserve history when editing names. Test midnight, missed days, duplicate taps and export and restore."
+    ],
+    [
+      "kit-30",
+      "codex",
+      "Apps",
+      "Make an invoice generator",
+      "Generate clean printable invoices.",
+      "Build an offline invoice editor for [business type]. Include item rows, discounts, configurable tax, currency and print CSS. Use integer minor units and test rounding, zero quantities and long item names."
+    ],
+    [
+      "kit-31",
+      "codex",
+      "Apps",
+      "Create an offline quiz",
+      "Give feedback after each answer.",
+      "Turn [question bank] into a keyboard-friendly quiz with seeded shuffle and review mode. Validate answers against the supplied key. Test duplicate questions, empty sets and restarting."
+    ],
+    [
+      "kit-32",
+      "codex",
+      "Apps",
+      "Build a CSV dashboard",
+      "Inspect messy data locally.",
+      "Create a browser dashboard for [CSV schema]. Add column mapping, filters, totals and an accessible data table. Parse quoted delimiters and show rejected rows. Keep files local."
+    ],
+    [
+      "kit-33",
+      "codex",
+      "Code",
+      "Trace a memory leak",
+      "Compare repeated mount cycles.",
+      "Measure [component] over 30 open and close cycles in a test environment. Check timers, listeners and detached nodes. Add teardown where justified and compare before and after counts."
+    ],
+    [
+      "kit-34",
+      "codex",
+      "Code",
+      "Improve accessibility",
+      "Fix keyboard navigation first.",
+      "Audit [page] using only the keyboard. Trace focus through dialogs and validation errors. Fix inaccessible names and lost focus, then provide a reproducible keyboard test sequence."
+    ],
+    [
+      "kit-35",
+      "codex",
+      "Code",
+      "Fix timezone drift",
+      "Test date-only and timestamp inputs.",
+      "Investigate [date issue] using UTC, Asia/Kolkata and a daylight-saving zone. Separate calendar dates from instants. Add regression tests around midnight and document the storage format."
+    ],
+    [
+      "kit-36",
+      "codex",
+      "Apps",
+      "Prototype a browser game",
+      "Create original one-touch gameplay.",
+      "Build an original game based on [mechanic] with a 60-second round, touch and keyboard controls, readable scoring and pause on blur. Use original procedural shapes. Test restart and collision boundaries."
+    ],
+    [
+      "kit-37",
+      "claude",
+      "Code",
+      "Map an unfamiliar repository",
+      "Trace a request through the stack.",
+      "Trace [user action] from entry point to storage. Cite files and functions. Draw a compact sequence diagram, identify error paths and propose one safe first contribution without editing code."
+    ],
+    [
+      "kit-38",
+      "claude",
+      "Code",
+      "Reduce bundle size",
+      "Find costly modules with evidence.",
+      "Measure the production bundle for [route]. Identify duplicate dependencies and unused imports. Lazy-load one noncritical module and compare compressed sizes and first interaction behavior."
+    ],
+    [
+      "kit-39",
+      "claude",
+      "Code",
+      "Document an API",
+      "Turn real handlers into examples.",
+      "Read [route handlers] and tests. Generate OpenAPI descriptions with synthetic request examples, errors and pagination. Mark inferred behavior and validate examples against the schema."
+    ],
+    [
+      "kit-40",
+      "claude",
+      "Apps",
+      "Add dark mode",
+      "Keep contrast and user preferences.",
+      "Introduce design tokens for [app]. Support system preference and manual override. Prevent first-paint flashes. Check disabled controls, charts, inputs and focus rings in both themes."
+    ],
+    [
+      "kit-41",
+      "claude",
+      "Code",
+      "Stabilize flaky tests",
+      "Isolate timing and order dependencies.",
+      "Run [test suite] repeatedly with a fixed seed and then a shuffled order. Inspect shared fixtures and clocks. Replace arbitrary delays with observable conditions and report remaining failures."
+    ],
+    [
+      "kit-42",
+      "hermes",
+      "Research",
+      "Watch a standards page",
+      "Summarize verified policy changes.",
+      "Compare [official page] to [saved snapshot]. Identify changed wording, effective dates and impacted tasks. Quote only brief phrases, link the source and mark uncertain interpretations."
+    ],
+    [
+      "kit-43",
+      "hermes",
+      "Planning",
+      "Prepare a learning queue",
+      "Build practice from saved links.",
+      "Sort [saved reading list] by prerequisite and length. Pick three items for [weekly time]. Give one recall exercise and one practical task per item. Avoid inventing content for blocked links."
+    ],
+    [
+      "kit-44",
+      "hermes",
+      "Work",
+      "Clean up downloads safely",
+      "Preview a reversible file plan.",
+      "Inspect names and metadata in [approved directory]. Propose folders, duplicate candidates and reversible moves in a CSV. Do not rename, upload or delete anything."
+    ],
+    [
+      "kit-45",
+      "hermes",
+      "Research",
+      "Check citations",
+      "Verify titles, links and evidence.",
+      "For each claim in [draft], locate the cited source, check publication date, and label support as direct, partial or absent. List inaccessible pages separately. Return suggested corrections."
+    ],
+    [
+      "kit-46",
+      "opencode",
+      "Code",
+      "Add a dry-run mode",
+      "Preview changes before writing.",
+      "For [command], separate planning from execution. Add a dry-run flag that prints target paths and counts. Test that file contents, timestamps and external services are untouched in preview."
+    ],
+    [
+      "kit-47",
+      "opencode",
+      "Apps",
+      "Create a markdown viewer",
+      "Make long documents navigable.",
+      "Implement a local viewer for [markdown sample] with a heading outline, search and print mode. Disable raw HTML and remote resources. Test nested lists and duplicate headings."
+    ],
+    [
+      "kit-48",
+      "opencode",
+      "Code",
+      "Improve error messages",
+      "Give users a recovery step.",
+      "Review [CLI errors]. Replace vague messages with a cause and a safe corrective action. Keep exit codes stable. Test missing paths, malformed input and permission errors without exposing file contents."
+    ],
+    [
+      "kit-49",
+      "smol",
+      "Research",
+      "Classify support tickets",
+      "Route uncertain requests to review.",
+      "Design a Python agent using [synthetic tickets] and [label set]. Return one label, short evidence and an uncertainty flag per ticket. Validate against a held-out set and summarize errors."
+    ],
+    [
+      "kit-50",
+      "smol",
+      "Code",
+      "Build a unit converter",
+      "Constrain tool calls to known units.",
+      "Create a smolagents example that calls a deterministic converter for [units]. Reject incompatible dimensions and unknown units. Include round-trip tests and a mocked model response."
+    ],
+    [
+      "kit-51",
+      "smol",
+      "Research",
+      "Compare two policies",
+      "Extract change evidence by section.",
+      "Design a local document tool for [old text] and [new text]. Match headings, show additions and removals, and cite section IDs. Preserve unresolved matches for manual review."
+    ],
+    [
+      "kit-52",
+      "hands",
+      "Code",
+      "Test a dependency upgrade",
+      "Change one package at a time.",
+      "In a temporary branch compare [dependency] before and after [version]. Review migration notes, run affected tests, and report changed behavior and lockfile impact. Do not publish."
+    ],
+    [
+      "kit-53",
+      "hands",
+      "Code",
+      "Find a broken example",
+      "Check documentation against actual APIs.",
+      "Run [example] in a disposable fixture using documented versions. Identify the earliest mismatch. Update the smallest snippet and add a test that executes it without external services."
+    ],
+    [
+      "kit-54",
+      "hands",
+      "Apps",
+      "Check a release build",
+      "Verify a clean install and first run.",
+      "Build [app] from a clean checkout in isolation. Check startup, navigation, empty state and restart using synthetic data. Return an evidence table with failures, skipped checks and exact commands."
     ]
   ]
 }
