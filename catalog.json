@@ -3,7 +3,7 @@
     "muse": [
       "Meta Muse",
       "https://muse.ai/",
-      "Plan journeys, research purchases and build personal trackers.",
+      "Plan journeys, research purchases and coordinate logistics with approved Muse connections.",
       "#87bbff",
       "∞",
       ""
@@ -11,7 +11,7 @@
     "duet": [
       "Claude Duet",
       "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
-      "Turn connected calendars, project notes and email into daily plans.",
+      "Plan work from connected tools and choose a model and effort level on eligible plans.",
       "#ffab80",
       "✳",
       ""
@@ -27,7 +27,7 @@
     "gemini": [
       "Gemini",
       "https://gemini.google.com/",
-      "Plan video shots, edit images and work with multimodal inputs.",
+      "Edit images with saved styles, plan videos and work across files on supported devices.",
       "#baa5ff",
       "✦",
       ""
@@ -51,7 +51,7 @@
     "opencode": [
       "OpenCode",
       "https://github.com/anomalyco/opencode",
-      "Work through development tasks with a terminal coding agent.",
+      "Work on code in the terminal and use permission-controlled web access in Code Mode.",
       "#becbf3",
       "◫",
       "anomalyco/opencode"
@@ -71,15 +71,86 @@
       "#8dd7ed",
       "✋",
       "OpenHands/OpenHands"
+    ],
+    "goose": [
+      "goose",
+      "https://goose-docs.ai/docs/quickstart",
+      "Use a desktop or terminal agent for local project reviews and repeatable tasks.",
+      "#80dacc",
+      "G",
+      "aaif-goose/goose"
     ]
   },
   "updates": [
+    [
+      "2027-01-01",
+      "hands",
+      "OpenHands 1.60.1 fixes gaps in time series",
+      "Charts leave gaps for missing values. The model router editor also keeps a custom classifier you type.",
+      "https://github.com/OpenHands/OpenHands/releases/tag/v1.60.1"
+    ],
+    [
+      "2027-01-01",
+      "hermes",
+      "Hermes Agent 1.1.3 reaches stable channels",
+      "The patch bundles changes since 1.1.2 for desktop, CLI, Docker and Hermes Cloud.",
+      "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3"
+    ],
+    [
+      "2026-12-29",
+      "opencode",
+      "OpenCode 2.7 moves web fetching into Code Mode",
+      "The webfetch permission still governs web requests. A separate permission controls access to approved OpenCode API routes.",
+      "https://github.com/anomalyco/opencode/releases/tag/v2.7.0"
+    ],
+    [
+      "2026-12-24",
+      "smol",
+      "smolagents 1.26.2 separates Gradio sessions",
+      "Each browser session gets its own agent and memory. For a custom executor or remote sandbox, provide a factory that builds a fresh agent.",
+      "https://github.com/huggingface/smolagents/releases/tag/v1.26.2"
+    ],
     [
       "2026-12-23",
       "codex",
       "CLI 0.180.0 adds reasoning effort controls",
       "Set the effort for an individual execution or code review with --effort.",
       "https://developers.openai.com/codex/changelog/"
+    ],
+    [
+      "2026-12-21",
+      "duet",
+      "Duet adds model and effort settings",
+      "Choices apply to new chats and tasks on Pro, Max and Ultra, plus Team where the organization allows it.",
+      "https://claude.com/changelog/choose-claude-duet-model-on-more-plans"
+    ],
+    [
+      "2026-12-21",
+      "claude",
+      "Claude Code advisor default changes January 5",
+      "Anthropic says the experimental advisor will be off by default from January 5, 2027 for users connecting through its own API and apps.",
+      "https://claude.com/changelog/claude-code-advisor-turns-off-by-default"
+    ],
+    [
+      "2026-12-21",
+      "muse",
+      "Meta introduces Muse Network",
+      "People who connect can let their agents coordinate shared plans. Review what each participant needs to know first.",
+      "https://muse.ai/blog/how-we-built-muse-network"
+    ],
+    [
+      "2026-12-18",
+      "muse",
+      "Muse adds an optional Interests connector",
+      "Enabling it can share a summary of interests with other Meta apps for personalization, including ads and shopping recommendations.",
+      "https://muse.ai/blog/muse-interests-connector"
+    ],
+    [
+      "2026-12-17",
+      "goose",
+      "goose 1.64 adds tool outcomes to hooks",
+      "PostToolUse hooks now receive the result and error, so workflows can distinguish a completed step from a failed one.",
+      "https://github.com/aaif-goose/goose/releases/tag/v1.64.0"
     ],
     [
       "2026-12-15",
@@ -89,11 +160,25 @@
       "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/"
     ],
     [
+      "2026-12-15",
+      "gemini",
+      "Gemini expands computer use on Mac",
+      "Free access is rolling out in English to personal accounts for adults in India, the US, Japan and Korea. Users choose which apps are available.",
+      "https://gemini.google/release-notes/"
+    ],
+    [
       "2026-12-10",
       "duet",
       "Claude Duet leaves research preview",
       "Duet can check connected work tools for tasks. Review which accounts you connect.",
       "https://claude.com/changelog/claude-duet-out-of-research-preview"
+    ],
+    [
+      "2026-12-08",
+      "gemini",
+      "Gemini adds reusable image styles",
+      "Save references, colors or fonts, then mention the saved style when creating or editing images in Gemini.",
+      "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
     ],
     [
       "2026-12-02",
@@ -745,6 +830,63 @@
       "Check a release build",
       "Verify a clean install and first run.",
       "Build [app] from a clean checkout in isolation. Check startup, navigation, empty state and restart using synthetic data. Return an evidence table with failures, skipped checks and exact commands."
+    ],
+    [
+      "goose-assets",
+      "goose",
+      "Work",
+      "Check a creator handoff folder",
+      "Find missing captions, covers and export variants before delivery.",
+      "Review only the filenames and media metadata in [project folder]. For each episode match [required formats] by episode number and language. Flag missing subtitles, duplicate cuts and mismatched durations beyond [tolerance]. Return a checklist with relative paths. Never rename, upload or delete anything."
+    ],
+    [
+      "goose-reconcile",
+      "goose",
+      "Work",
+      "Reconcile two content calendars",
+      "Preview repeatable matching rules without editing either calendar.",
+      "Compare [planning CSV] with [production CSV] using [asset ID] and [time zone]. List unmatched rows, duplicate IDs and date shifts separately. Show the matching rule and three synthetic edge cases, then draft a reusable read-only checklist. Keep both files local and leave them unchanged."
+    ],
+    [
+      "serial-clue",
+      "gemini",
+      "Video",
+      "Script a three-part vertical mystery",
+      "Make each Short resolve one clue and open the next question.",
+      "Write three 25-second vertical microdramas around [ordinary object] in [location] for [language]. Use two original characters. Start each part with a visible consequence. Give timecoded camera moves, one short line per shot and a prop continuity note. Pay off the opening clue in part three. Keep all action filmable on a phone.",
+      "https://blog.youtube/culture-and-trends/the-evolution-of-web-series-on-youtube-microdramas/"
+    ],
+    [
+      "brand-crops",
+      "gemini",
+      "Images",
+      "Adapt one design to three crops",
+      "Keep product details consistent across a story, feed post and banner.",
+      "Using [owned product reference] and [saved style or palette], design 9:16, 4:5 and 16:9 compositions for [campaign]. Preserve the packaging and lettering. Reserve negative space for [headline] without rendering it. Specify crop boundaries and check each version for clipped labels, altered colors and invented claims."
+    ],
+    [
+      "caption-timeline",
+      "codex",
+      "Apps",
+      "Build a subtitle timing checker",
+      "Catch overlapping captions before a vertical video goes live.",
+      "Build a local-only browser app for [SRT or WebVTT] captions. Show overlaps, inverted cue times and lines above [characters per second]. Jump from each finding to the exact cue. Preserve Unicode and multiline dialogue. Offer a preview before export. Test mixed line endings, adjacent cues, emoji and invalid timestamps with synthetic fixtures."
+    ],
+    [
+      "handoff-gaps",
+      "hands",
+      "Code",
+      "Test a chart with missing observations",
+      "Check that a missing measurement is distinct from a real zero.",
+      "In [chart component], use a local fixture with [interval], one missing observation, a zero and an out-of-order point. Check the line, tooltip and accessible table. Explain where missing values are converted. Propose a minimal patch and run the relevant tests in isolation. Do not publish changes."
+    ],
+    [
+      "duet-readiness",
+      "duet",
+      "Work",
+      "Check a launch for unresolved decisions",
+      "Separate launch blockers from optional polish across project notes.",
+      "Review only [approved project notes] and [launch checklist] for [release date]. For each required decision, quote the shortest supporting phrase and link its source. Flag contradictions, missing owners and stale sign-offs. Return a read-only go/no-go brief. Do not contact anyone, update tasks or assume approval."
     ]
   ]
 }
